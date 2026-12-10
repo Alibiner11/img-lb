@@ -1,0 +1,69 @@
+/* Neutral workspace palette. Semantic colors are only for state feedback. */
+:root {
+  --ink-0: #0b0b0b;
+  --ink-1: #111111;
+  --ink-2: #181818;
+  --ink-3: #222222;
+  --line: #393939;
+  --line-strong: #555555;
+  --text: #f2f2f2;
+  --text-muted: #a6a6a6;
+  --text-faint: #767676;
+  --success: #70c38b;
+  --warning: #e2b553;
+  --danger: #e37b82;
+  color: var(--text);
+  background: var(--ink-0);
+}
+
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline-color: #e5e5e5; }
+.app-shell { background: var(--ink-0); }
+.app-rail, .canvas-tools { background: var(--ink-1); border-color: var(--line); }
+.brand { color: var(--text); }.brand-mark { color: #f3f3f3; background: var(--ink-3); border-color: var(--line-strong); }
+.rail-item { color: var(--text-muted); }.rail-item:hover { color: var(--text); background: var(--ink-3); }.rail-item.active { color: var(--text); background: #303030; }
+.avatar { color: var(--text); background: #3a3a3a; }
+
+.topbar, .prompt-dock { background: var(--ink-1); border-color: var(--line); }
+.project-title span.status-success { color: var(--success); }
+.project-title span.status-pending, .project-title span.status-neutral { color: var(--text-muted); }
+.project-title span.status-error { color: var(--danger); }
+.project-name-button { padding: 4px 5px; border: 0; border-radius: 5px; color: inherit; background: transparent; text-align: left; }.project-name-button:hover { background: #252525; }
+.quiet-button, .icon-button, .back-button { color: #d7d7d7; background: var(--ink-3); border-color: var(--line); }
+.quiet-button:hover, .icon-button:hover, .back-button:hover { color: #fff; background: #383838; }.count { color: #d7d7d7; background: #3b3b3b; }
+.tool { color: var(--text-muted); }.tool:hover { color: var(--text); background: var(--ink-3); }.tool.active { color: #fff; background: #383838; border-color: #656565; }.tool-separator { background: var(--line); }
+.flow-area { background: var(--ink-2); }
+.react-flow__controls { border-color: var(--line-strong); }.react-flow__controls button { background: var(--ink-3); border-bottom-color: var(--line-strong); fill: #d7d7d7; }.react-flow__controls button:hover { background: #383838; }
+.react-flow__minimap { background: var(--ink-2); border-color: var(--line-strong); }.react-flow__edge-text { fill: var(--text-muted); }.react-flow__edge-textbg { fill: var(--ink-3); }
+.canvas-hint { color: var(--text-muted); background: var(--ink-2); border-color: var(--line-strong); }.canvas-hint svg { color: #e4e4e4; }.divider { background: #616161; }
+
+.canvas-node { color: var(--text); background: var(--ink-3); border-color: var(--line-strong); box-shadow: 0 12px 32px rgb(0 0 0 / 30%); }
+.canvas-node.selected { border-color: #e2e2e2; box-shadow: 0 0 0 2px rgb(255 255 255 / 16%), 0 12px 32px rgb(0 0 0 / 34%); }
+.node-head { border-color: var(--line); }.node-head svg { color: #dedede; }.node-state, .node-foot { color: var(--text-muted); }.image .node-state { color: var(--success); }
+.image-empty, .video-still { color: #d8d8d8; background: linear-gradient(145deg, #3a3a3a, #292929 48%, #1c1c1c); }.node-copy { color: #dedede; }.node-text-editor { width: 100%; min-height: 66px; box-sizing: border-box; resize: vertical; border: 0; outline: 0; background: transparent; font: inherit; }
+.node-actions button { color: #dedede; background: #2a2a2a; border-color: #555; }.node-actions button:hover { color: #fff; background: #3b3b3b; }.react-flow__handle { background: #a8a8a8; border-color: #f2f2f2; }
+
+.inspector { background: var(--ink-2); border-color: var(--line); }.eyebrow, .inspector-tabs button, .inspector-section p, .empty-inspector { color: var(--text-muted); }
+.inspector-tabs { border-color: var(--line); }.inspector-tabs .active { color: var(--text); border-color: #e0e0e0; }
+.inspector-section label, .mask-controls label, .form-card label, .vision-grid label { color: #dedede; }.wide-button { color: #dedede; background: #282828; border-color: var(--line-strong); }.wide-button:hover { background: #373737; }
+.privacy-note { color: var(--text-muted); background: #282828; }.privacy-note svg, .privacy-note button { color: #e2e2e2; }.empty-inspector svg { color: #929292; }.empty-inspector h2 { color: #e5e5e5; }
+
+.prompt-kind { color: #e0e0e0; }.prompt-kind svg:first-child { color: #e0e0e0; }
+.prompt-dock textarea, .form-card input, .mask-controls textarea, .vision-grid select { color: var(--text); background: #161616; border-color: var(--line-strong); }
+.prompt-dock textarea::placeholder, .form-card input::placeholder, .mask-controls textarea::placeholder { color: var(--text-faint); }
+.add-draft, .primary-button { color: #111; background: #ededed; border-color: #fff; }.add-draft:hover, .primary-button:hover { background: #fff; }
+.secondary-button { color: #dedede; background: #292929; border-color: var(--line-strong); }.secondary-button:hover { background: #3a3a3a; }
+
+.library, .settings-page { background: var(--ink-1); }
+.library-header p, .settings-header p, .folder-item, .new-folder, .project-card small, .settings-nav button, .connection-head p, .connection-row p, .form-note { color: var(--text-muted); }
+.folder-item:hover, .folder-item.active, .settings-nav button.active, .settings-nav button:hover { color: var(--text); background: #303030; }.new-folder { color: #dedede; }
+.project-card { color: var(--text); background: var(--ink-3); border-color: var(--line); }.project-card:hover { border-color: #a0a0a0; }.project-placeholder { color: #dfdfdf; background: linear-gradient(135deg, #393939, #242424); }
+.project-card.new { background: var(--ink-2); }.project-card.new span { color: #f1f1f1; background: #393939; }
+.connection-empty, .connection-row, .form-card { color: var(--text); background: var(--ink-3); border-color: var(--line-strong); }.connection-empty { border-style: dashed; }.connection-empty svg { color: #dedede; }.connection-empty h3 { color: var(--text); }
+.connection-icon { color: #f1f1f1; background: #3a3a3a; }.capability { color: #dedede; background: #383838; }
+
+.toast { color: #e8e8e8; background: #252525; border-color: #4a4a4a; }.toast > svg { color: var(--success); }.toast button { color: var(--text-muted); }
+.modal-scrim { background: #000; backdrop-filter: none; }.modal { background: var(--ink-3); border-color: var(--line-strong); }.modal-head, .modal-footer { border-color: var(--line); }
+.mode-buttons button { color: #dedede; background: #282828; border-color: var(--line-strong); }.mode-buttons button.active { color: #fff; background: #393939; border-color: #d4d4d4; }
+.callout { color: #cfcfcf; background: #282828; border-left-color: #b4b4b4; }.mask-stage { background: var(--ink-1); border-color: var(--line-strong); }.mask-dot { background: rgb(245 245 245 / 42%); border-color: rgb(255 255 255 / 78%); }
+.mask-controls output { color: var(--text-muted); }.mask-controls input[type=range] { accent-color: #e5e5e5; }
+.form-error { color: var(--danger); } button:disabled { color: #777; cursor: not-allowed; opacity: .72; }

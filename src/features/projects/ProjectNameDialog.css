@@ -1,0 +1,4 @@
+.project-name-dialog { width: min(460px, 100%); }
+.project-name-form { padding: 20px; }.project-name-form label { display: block; color: #dedede; font-size: 11px; font-weight: 650; }
+.project-name-form input { width: 100%; margin-top: 7px; padding: 10px; color: var(--text); background: #161616; border: 1px solid var(--line-strong); border-radius: 7px; font-size: 13px; }
+.project-name-form .form-note { margin: 12px 0 0; }

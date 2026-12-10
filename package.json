@@ -1,0 +1,31 @@
+{
+  "name": "canvas-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "check": "npm run build && npm run test:providers && npm run test:canvas && npm run test:home && cargo fmt --manifest-path src-tauri/Cargo.toml -- --check && cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets -- -D warnings && cargo test --manifest-path src-tauri/Cargo.toml",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "test:providers": "node scripts/run-bundled-node-test.mjs tests/providers.test.ts",
+    "test:canvas": "node scripts/run-bundled-node-test.mjs tests/canvasConnection.test.ts",
+    "test:home": "node scripts/run-bundled-node-test.mjs tests/projectWorkspace.test.ts"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.9.1",
+    "@xyflow/react": "^12.10.0",
+    "@tabler/icons-react": "^3.36.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.5",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  }
+}
